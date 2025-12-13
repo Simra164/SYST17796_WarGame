@@ -13,11 +13,15 @@ import java.util.ArrayList;
  *
  * @author dancye
  * @author Paul Bonenfant Jan 2020
+ * @modifier Arshdeep Singh 
+ * @modifier Rajandeep Singh 
+ * @modifier Simranpreet Kaur 
+ * @modifier Harjass Kaur 
  */
 public abstract class Game {
 
-    private final String name;//the title of the game
-    private ArrayList<Player> players;// the players of the game
+    private final String name;
+    private ArrayList<Player> players;
 
     public Game(String name) {
         this.name = name;
